@@ -26,28 +26,8 @@
             gap: 4px;
         }
 
-        .link-grid2 {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 4px;
-        }
-
         a {
             color: #000000;
-            text-decoration: none;
-        }
-
-        .hidden {
-            display: none !important;
-        }
-
-        /* ========== 汉堡菜单 ========== */
-        .menu-toggle {
-            position: relative;
-        }
-
-        .hidden {
-            display: none;
         }
 
         /* ========== 壁纸卡片样式 ========== */
@@ -79,54 +59,56 @@
 </head>
 <body style="background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat; background-image: url('https://vbn262.github.io/0.jpeg');">
     <div style="padding: 0 16px; position: sticky; top: 0; z-index: 999;">
-        <div style="max-width: 999px; margin: 0 auto; border-radius: 0.75rem;">
+        <div style="max-width: 999px; margin: 0 auto;">
             <div>
                 <div style="font-size: 45px; display: flex; justify-content: center; text-shadow: 0 0 2px #000, 0 0 #e9c46a; color: #FF4D8D;"><b id="clock" role="timer" aria-live="polite"></b><b id="weekday" aria-live="polite"></b></div>
                 <div id="date" style="font-size: 28px; display: flex; justify-content: center; font-weight: bold; text-shadow: 0 0 2px #000, 0 0 #e9c46a; color: #FF4D8D;" aria-live="polite"></div>
             </div>
-            <div style="border-radius: 6px; border: 1px solid #f9a8d4; border-color: #f9a8d4; margin-bottom: 16px; padding: 16px;">
-                <div style="font-size: 21px;">
-                    <div style="background: rgba(255,250,255); display: grid; padding: 4px;">
-                        <div>网站创始人：夕井云于泽（网页搜索“夕井云于泽”并关注）<br>社交平台：抖音、哔哩哔哩、微博、今日头条</div>
-                        <a href="https://vbn262.com/mj">创始人做的小说网站：《冖井之旅》</a>
-                        <div style="display: flex !important; justify-content: space-between; align-items: center;">
-                            <a href="https://fanqienovel.com/author-page/2138987428605193" target="_blank" rel="noopener noreferrer" style="color: #FF6B9D;"><b>夕井云于泽的写作账号</b></a>
-                            <a href="https://www.bilibili.com/video/BV1GJ411x7h7/" target="_blank" rel="noopener noreferrer">夕井云于泽的网站福利</a>
-                        </div>
-                        <div style="display: flex !important; justify-content: space-between; align-items: center;">
-                            <div>2024/9网页制作</div><div>2025/4网站上线</div>
-                        </div>
-                        <div style="padding: 16px;">
-                            <div style="display: flex !important; justify-content: space-between; align-items: center;">
-                                <a href="https://github.com/vbn262/vbn262.github.io" target="_blank" rel="noopener noreferrer" style="color: #FF6B9D;">github</a>
-                                <i id="menu-toggle" class="menu-toggle fab fa-github"></i>
-                            </div>
-                            <div id="mobile-menu" class="hidden">
-                                开源代码使用规范 请仔细阅读并遵守：所有代码使用需遵守相关法律法规，不得用于非法用途，本站代码可商用，须保留完整版权声明；禁止冒充原创、篡改作者信息、
-                                商用牟利、删改版权标识，使用我的网页开源代码即表示您同意遵守上述条款和相关法律法规，所有开源代码的版权仍归夕井云于泽所有，使用必须保留原作者信息和版权声明
-                            </div>
-                        </div>
-                    </div>
+            <div style="padding: 0 32px;">
+                <div style="border: 1px solid #f9a8d4; border-color: #f9a8d4; font-size: 21px;">
                     <div style="background: rgba(241,236,228,0.5); backdrop-filter: blur(1px);">
-                        <div style="border-bottom: 3px solid #f9a8d4; text-align: center; padding: 4px 0;">
-                            <div style="color: #FF4D8D;">暂无夕井云于泽，安卓等应用<br>真！真！真！纯净无广告体验</div>
-                            <div class="link-grid2" style="display: grid;">
-                                <a href=""><i class="fa-solid fa-mobile-screen"></i><br>手机版</a>
-                                <a href="" style="color: #0078D7;"><i class="fa-solid fa-display"></i><br>电脑版</a>
-                            </div>
-                        </div>
-                        <div class="link-grid2">
+                        <div class="link-grid">
                             <a href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer" style="padding: 8px; display: flex; align-items: center; gap: 8px;">
                                 <img src="https://www.minecraft.net/content/dam/minecraftnet/franchise/logos/minecraft-creeper-face.jpg" width="20" height="20" loading="lazy" style="max-width: 100%; height: auto;"><b>Minecraft</b>
                             </a>
                             <a href="https://mcjpg.org/nav/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>MCJPG组织</b></a>
-                            <a href="https://jdk.java.net/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>Java</b></a>
                             <a href="https://www.4399.com/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>4399小游戏</b></a>
                             <a href="https://pvp.qq.com/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>王者荣耀</b></a>
                             <a href="https://tv.cctv.com/live/cctv13/m/index.shtml" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>CCTV</b></a>
                             <a href="https://flingtrainer.com/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>Fling Trainer</b></a>
                             <a href="https://steampowered.com/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>Steam</b></a>
                             <a href="https://epicgames.com/" target="_blank" rel="noopener noreferrer" style="padding: 8px;"><b>Epic</b></a>
+                        </div>
+                    </div>
+                    <div style="background: rgba(255,250,255); display: grid; padding: 16px 0;">
+                        <div style="display: flex !important; justify-content: space-between; align-items: center;">
+                            <div>网站创始人：夕井云于泽（网页搜索“夕井云于泽”并关注）<br>社交平台：抖音、哔哩哔哩、微博、今日头条</div>
+                            <div>
+                                <a href="https://fanqienovel.com/author-page/2138987428605193" target="_blank" rel="noopener noreferrer" style="color: #FF6B9D;"><b>夕井云于泽的写作账号</b></a>
+                                <br><a href="https://www.bilibili.com/video/BV1GJ411x7h7/" target="_blank" rel="noopener noreferrer">夕井云于泽的网站福利</a>
+                            </div>
+                        </div>
+                        <div style="padding: 16px 0;">
+                            <div style="display: flex !important; justify-content: space-between; align-items: center;">
+                                <div>2024/9网页制作</div><div>2025/4网站上线</div>
+                            </div>
+                        </div>
+                        <div style="padding: 16px 0;">
+                            <div style="display: flex !important; justify-content: space-between; align-items: center;">
+                                <a href="https://vbn262.com/mj">创始人做的小说网站：《冖井之旅》</a>
+                                <a href="https://github.com/vbn262/vbn262.github.io" target="_blank" rel="noopener noreferrer" style="color: #FF6B9D;"><i class="fab fa-github"></i>github</a>
+                            </div>
+                            <div>
+                                开源代码使用规范 请仔细阅读并遵守：所有代码使用需遵守相关法律法规，不得用于非法用途，本站代码可商用，须保留完整版权声明；禁止冒充原创、篡改作者信息、
+                                商用牟利、删改版权标识，使用我的网页开源代码即表示您同意遵守上述条款和相关法律法规，所有开源代码的版权仍归夕井云于泽所有，使用必须保留原作者信息和版权声明
+                            </div>
+                        </div>
+                        <div style="border-top: 3px solid #f9a8d4; text-align: center; padding: 4px 0;">
+                            <div style="color: #FF4D8D;">暂无夕井云于泽，安卓等应用<br>真！真！真！纯净无广告体验</div>
+                            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px;">
+                                <a href=""><i class="fa-solid fa-mobile-screen"></i><br>手机版</a>
+                                <a href="" style="color: #0078D7;"><i class="fa-solid fa-display"></i><br>电脑版</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -137,7 +119,7 @@
         <div style="max-width: 999px; margin: 0 auto; border: 1px solid pink;">
             <div style="padding: 8px; display: grid; gap: 8px; background: rgba(243,244,246,0.5); backdrop-filter: blur(4px);">
                 <div id="wallPage">
-                    <div class="link-grid2" style="padding: 4px 0;">
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; padding: 4px 0;">
                         <img src="https://vbn262.com/01.jpg" width="1920" height="1080" loading="lazy" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
                         <img src="https://vbn262.com/02.jpg" width="1920" height="1080" loading="lazy" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
                     </div>
@@ -159,22 +141,15 @@
         <div id="copyrightText" style="color: #ffc0cb; font-size: 20px; font-weight: bold; text-align: center;"></div>
     </div>
 
-    <script>
-        document.getElementById('copyrightText').innerText = `Copyright © vbn262.com 版权所有 2025‑${new Date().getFullYear()}`;
+    <script>document.getElementById('copyrightText').innerText = `Copyright © vbn262.com 版权所有 2025‑${new Date().getFullYear()}`;
         const updateTime = () => {
             const now = new Date();
             document.getElementById('clock').textContent = now.toTimeString().split(' ')[0];
             const weekdays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
             document.getElementById('date').textContent = `${now.getFullYear()}年${now.getMonth() + 1}月${now.getDate()}日`;
             document.getElementById('weekday').textContent = weekdays[now.getDay()];
-        };
-        updateTime();
-        setInterval(updateTime, 1000);
-        const menuToggle = document.getElementById('menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuToggle.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        };updateTime();setInterval(updateTime, 1000);
+
         const WALLPAPER_DATA = [
             { tag: "图片", url: "https://vbn262.github.io/6.webp" },
             { tag: "图片", url: "https://vbn262.github.io/5.jpg" },
@@ -243,7 +218,6 @@
                     img.classList.add('loaded');
                 };
             });
-        } renderWallpapers("图片");
-    </script>
+        } renderWallpapers("图片");</script>
 </body>
 </html>
